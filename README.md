@@ -10,13 +10,13 @@
 
 ### 01 · Z2iptv
 
-<a href="https://king2soft.github.io/projects/z2iptv/"><img src="assets/iptv-smarters.png" alt="Z2iptv" width="760"></a>
+<a href="https://king2soft.github.io/projects/z2iptv/"><img src="assets/z2iptv.png" alt="Z2iptv" width="760"></a>
 
 **Z2iptv تطبيق ويب عربي لبث وتشغيل محتوى الـ IPTV عبر المتصفح، يتيح تسجيل الدخول بحسابات Xtream أو روابط القنوات مع دعم التجربة المجانية.**
 
 `WEB APP` `XTREAM` `EPG GUIDE` `RTL ARABIC`
 
-🔗 **[افتح الموقع الحي](https://dragonboll2.blogspot.com/)**
+🔗 **[افتح الموقع الحي](https://z2iptv.blogspot.com/)**
 
 ---
 
