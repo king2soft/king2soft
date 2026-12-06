@@ -8,11 +8,11 @@
 
 ## 🚀 مشاريعي
 
-### 01 · IPTV SMARTERS
+### 01 · Z2iptv
 
-<a href="https://king2soft.github.io/projects/iptv-smarters/"><img src="assets/iptv-smarters.png" alt="IPTV SMARTERS" width="760"></a>
+<a href="https://king2soft.github.io/projects/iptv-smarters/"><img src="assets/iptv-smarters.png" alt="Z2iptv" width="760"></a>
 
-**تطبيق ويب عربي لبث وتشغيل محتوى الـ IPTV عبر المتصفح، يتيح تسجيل الدخول بحسابات Xtream أو روابط القنوات مع دعم التجربة المجانية.**
+**Z2iptv تطبيق ويب عربي لبث وتشغيل محتوى الـ IPTV عبر المتصفح، يتيح تسجيل الدخول بحسابات Xtream أو روابط القنوات مع دعم التجربة المجانية.**
 
 `WEB APP` `XTREAM` `EPG GUIDE` `RTL ARABIC`
 
