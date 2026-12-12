@@ -60,9 +60,9 @@
 
 <a href="https://king2soft.github.io/projects/kora90pro/"><img src="assets/kora90pro.png" alt="كورة 90 برو (Kora90Pro)" width="760"></a>
 
-**منصة كرة قدم مفتوحة المصدر تعرض الأخبار المترجمة فورياً من 14 مصدراً عالمياً وعربياً، مع جدول المباريات وملعب التشكيل المرسوم وتصنيف FIFA.**
+**منصة كرة قدم عربية تعرض الأخبار المترجمة فورياً من 14 مصدراً عالمياً وعربياً، مع جدول المباريات وملعب التشكيل المرسوم وتصنيف FIFA.**
 
-`OPEN SOURCE` `14 SOURCES` `LIVE SCORES` `3 LANGS`
+`14 SOURCES` `LIVE SCORES` `3 LANGS` `FIFA RANKING`
 
 🔗 **[افتح الموقع الحي](https://kora90pro.blogspot.com/)**
 
