@@ -10,7 +10,7 @@
 
 ### 01 · Z2iptv
 
-<a href="https://king2soft.github.io/projects/z2iptv/"><img src="assets/z2iptv-live.png" alt="Z2iptv" width="760"></a>
+<a href="https://king2soft.github.io/projects/z2iptv/"><img src="assets/z2iptv-live.webp" alt="Z2iptv" width="760"></a>
 
 **Z2iptv تطبيق ويب عربي لبث وتشغيل محتوى الـ IPTV عبر المتصفح، يتيح تسجيل الدخول بحسابات Xtream أو روابط القنوات مع دعم التجربة المجانية.**
 
@@ -22,7 +22,7 @@
 
 ### 02 · متجر بيبو (Bebo Store)
 
-<a href="https://king2soft.github.io/projects/bebo-store/"><img src="assets/bebo-store.png" alt="متجر بيبو (Bebo Store)" width="760"></a>
+<a href="https://king2soft.github.io/projects/bebo-store/"><img src="assets/bebo-store.webp" alt="متجر بيبو (Bebo Store)" width="760"></a>
 
 **منصة تجارة إلكترونية عربية متعددة المتاجر والبائعين (Multi-vendor Marketplace)، تدعم 4 أدوار وتأكيد الطلبات عبر البريد والواتساب.**
 
@@ -34,7 +34,7 @@
 
 ### 03 · Nabd Fitness (نبض فيتنس)
 
-<a href="https://king2soft.github.io/projects/nabd-fitness/"><img src="assets/nabd-fitness.png" alt="Nabd Fitness (نبض فيتنس)" width="760"></a>
+<a href="https://king2soft.github.io/projects/nabd-fitness/"><img src="assets/nabd-fitness.webp" alt="Nabd Fitness (نبض فيتنس)" width="760"></a>
 
 **تطبيق ويب رياضي عربي لمتابعة التمارين البدنية والتغذية وحساب السعرات ومؤشر كتلة الجسم (BMI) بواجهة داكنة باللون الأخضر الزمردي.**
 
@@ -46,7 +46,7 @@
 
 ### 04 · نور الإيمان (Noor Al-Imaan)
 
-<a href="https://king2soft.github.io/projects/noraleaman-app/"><img src="assets/noraleaman-app.png" alt="نور الإيمان (Noor Al-Imaan)" width="760"></a>
+<a href="https://king2soft.github.io/projects/noraleaman-app/"><img src="assets/noraleaman-app.webp" alt="نور الإيمان (Noor Al-Imaan)" width="760"></a>
 
 **تطبيق إسلامي يومي شامل وخالٍ من الإعلانات يضم المصحف الشريف (604 صفحات / 114 سورة)، مواقيت الصلاة، بوصلة القبلة، السبحة، والأذكار.**
 
@@ -58,7 +58,7 @@
 
 ### 05 · كورة 90 برو (Kora90Pro)
 
-<a href="https://king2soft.github.io/projects/kora90pro/"><img src="assets/kora90pro.png" alt="كورة 90 برو (Kora90Pro)" width="760"></a>
+<a href="https://king2soft.github.io/projects/kora90pro/"><img src="assets/kora90pro.webp" alt="كورة 90 برو (Kora90Pro)" width="760"></a>
 
 **منصة كرة قدم عربية تعرض الأخبار المترجمة فورياً من 14 مصدراً عالمياً وعربياً، مع جدول المباريات وملعب التشكيل المرسوم وتصنيف FIFA.**
 
@@ -76,5 +76,7 @@
 ## 🌐 البورتفوليو الكامل
 
 [softawiy.blogspot.com](https://softawiy.blogspot.com/)
+
+كل المشاريع في صفحة واحدة على GitHub Pages: [king2soft.github.io](https://king2soft.github.io/)
 
 </div>
